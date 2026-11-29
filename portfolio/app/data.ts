@@ -165,6 +165,16 @@ export const projects: StackItem[] = [
 
 export const certifications: StackItem[] = [
   {
+    id: 'claude-foundations',
+    name: 'Claude Certified Developer - Foundations',
+    accent: true,
+    sub: 'Anthropic',
+    period: 'Nov 2026',
+    desc: 'Validates the ability to build, integrate, and ship production applications and agents on Claude using the Claude API, Claude Code, custom tools, and MCP servers.',
+    tech: ['Claude API', 'Claude Code', 'MCP', 'AI Agents'],
+    url: 'https://www.credly.com/earner/earned/badge/0e51a130-7bea-43e2-9ccc-319576b7210f',
+  },
+  {
     id: 'copilot',
     name: 'GitHub Copilot',
     accent: true,

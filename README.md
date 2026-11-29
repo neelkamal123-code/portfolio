@@ -54,6 +54,7 @@ Software Engineer II at Deloitte specializing in **.NET Core**, **Azure Cloud**,
 
 ## 🏆 Certifications
 
+- **[Claude Certified Developer - Foundations (Anthropic)](https://www.credly.com/earner/earned/badge/0e51a130-7bea-43e2-9ccc-319576b7210f)**  
 - **Microsoft Certified: Azure Developer Associate (AZ-204)**  
 - **Microsoft Certified: Azure AI Engineer Associate (AI-102)**  
 - **Microsoft Certified: Azure Fundamentals (AZ-900)**  
