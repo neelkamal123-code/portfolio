@@ -1,0 +1,258 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Neel Kamal
+% Based on: Jake's Resume (https://github.com/jakegut/resume)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+%----------FONT OPTIONS----------
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Neel Kamal} \\ \vspace{1pt}
+    \small Software Engineer II | Backend Engineer | .NET Core | Azure Cloud | Microservices \\ \vspace{1pt}
+    \small Gurugram, Haryana, India \\ \vspace{1pt}
+    \small \href{mailto:neelpunia382@gmail.com}{\underline{neelpunia382@gmail.com}} $|$ 
+    \href{https://linkedin.com/in/neelpunia}{\underline{Linkedin}} $|$
+    \href{https://github.com/neelkamal123-code}{\underline{Github}}  $|$
+   \href{https://neelkamalpunia.vercel.app}
+   {\underline{Portfolio Website}}
+\end{center}
+
+
+%-----------PROFESSIONAL SUMMARY-----------
+\section{Professional Summary}
+\small{Software Engineer II with 2+ years of experience building enterprise-grade backend systems and scalable solutions using .NET Core, Azure, and microservices architecture. Promoted twice within 18 months at Deloitte (BTA $\rightarrow$ SDE I $\rightarrow$ SDE II). Proven track record improving system performance by up to 40\% and delivering cloud-native platforms on Azure. Strong interest and hands-on exposure in AI-driven engineering workflows, with certifications including Azure Developer Associate, Azure AI Engineer Associate, and AZ-400 (DevOps Engineer Expert) focused on architecting secure, automated delivery pipelines. Seeking a Senior Backend Engineer role to drive technical ownership and design high-scale distributed systems.}
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages \& Frameworks}{: C\#, .NET Core 6/7/8, .NET Framework 4.8, ASP.NET Core Web API, Entity Framework Core, LINQ, Python} \\
+     \textbf{Cloud \& DevOps}{: Microsoft Azure (App Services, Functions, Storage, Key Vault, AKS), Azure DevOps, Docker, Kubernetes, CI/CD Pipelines, Git} \\
+     \textbf{Databases}{: SQL Server, MongoDB, Redis, Cosmos DB, Azure SQL Database, Query Optimization, Indexing Strategies} \\
+     \textbf{Architecture \& Tools}{: Microservices, RESTful APIs, Clean Architecture, SOLID Principles, Dependency Injection, Swagger/OpenAPI, Postman, Angular, RabbitMQ, Message Queues} \\
+     \textbf{Methodologies}{: Agile/Scrum, Test-Driven Development (TDD), Code Reviews, Performance Profiling, System Design} \\
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Deloitte}{August 2023 -- Present}
+      {Software Engineer II (Promoted from BTA $\rightarrow$ SDE I $\rightarrow$ SDE II)}{Gurugram, India}
+      \resumeItemListStart
+        \resumeItem{Developed and maintained REST APIs in .NET Core for tax transformation applications}
+        \resumeItem{Improved overall application performance through code cleanup, better query handling, and async programming}
+        \resumeItem{Designed and supported microservices-based solutions on Azure for document processing workflows}
+        \resumeItem{Implemented secure authentication and authorization using Azure AD and JWT for internal enterprise applications}
+        \resumeItem{Optimized SQL Server queries, views, and stored procedures for large reporting workloads}
+        \resumeItem{Worked with cross-functional teams to migrate legacy .NET Framework modules to .NET Core microservices}
+        \resumeItem{Mentored junior developers on coding standards, reviews, and Azure development practices}
+        \resumeItem{Automated deployment pipelines with Azure DevOps CI/CD to reduce manual release effort}
+        \resumeItem{Integrated MongoDB for high-throughput document storage use cases}
+        \resumeItem{Contributed to architecture decisions for reliable and cost-efficient cloud solutions}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Culture Circle}{November 2022 -- February 2023}
+      {Flutter Developer (Early-Stage Startup)}{Remote}
+      \resumeItemListStart
+        \resumeItem{Developed a production-ready Flutter mobile application from MVP to launch as an early engineering hire}
+        \resumeItem{Integrated sneaker authentication APIs and real-time inventory updates using WebSocket connections}
+        \resumeItem{Improved app startup speed using lazy loading, asset optimization, and widget tree improvements}
+        \resumeItem{Collaborated with backend engineers to define API contracts for listings, bidding, and transactions}
+        \resumeItem{Implemented state management with Provider and caching to improve app responsiveness}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Pet Mojo}{May 2022 -- August 2022}
+      {Flutter Frontend Developer}{Gurugram, India}
+      \resumeItemListStart
+        \resumeItem{Built responsive UI screens from Figma designs for the pet care booking application}
+        \resumeItem{Integrated REST APIs for booking, payment, and service provider tracking flows}
+        \resumeItem{Improved app performance through widget optimization, image lazy loading, and better state handling}
+        \resumeItem{Implemented Firebase Analytics and Crashlytics to monitor issues and improve app stability}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Settyl}{March 2022 -- May 2022}
+      {Full Stack Flutter Developer}{Remote}
+      \resumeItemListStart
+        \resumeItem{Handled regular app updates and feature improvements for the enterprise business management platform}
+        \resumeItem{Worked on API integration, state management, backend development with Node.js, and Dio client usage}
+        \resumeItem{Collaborated through GitHub workflows while delivering production-ready changes for S2P, P2P, Domestic, and EXIM workflows}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Claude Certified Developer - Foundations}{November 2026}
+      {Anthropic}{}
+    \resumeSubheading
+      {Microsoft Certified: DevOps Engineer Expert (AZ-400)}{February 2026}
+      {Microsoft}{}
+    \resumeSubheading
+      {Microsoft Certified: Azure Developer Associate (AZ-204)}{July 2025}
+      {Microsoft}{}
+    \resumeSubheading
+      {Microsoft Certified: Azure AI Engineer Associate (AI-102)}{February 2026}
+      {Microsoft}{}
+    \resumeSubheading
+      {Microsoft Certified: Azure Fundamentals (AZ-900)}{April 2025}
+      {Microsoft}{}
+    \resumeSubheading
+      {Java J2EE Certification}{September 2022}
+      {Wipro}{}
+  \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Maharaja Agrasen Institute of Technology}{2019 -- 2023}
+      {Bachelor of Technology (B.Tech) in Computer Science \& Engineering}{}
+      \resumeItemListStart
+        \resumeItem{Relevant Coursework: Data Structures, Algorithms, DBMS, Software Engineering, Object-Oriented Programming}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Notable Projects}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+        {\href{https://neelkamalpunia.vercel.app}{\textbf{Developer Portfolio}} $|$ \emph{Next.js, TypeScript, React, Tailwind CSS, Vercel, Google Analytics (GA4)}}{}
+        \resumeItemListStart
+          \resumeItem{Personal developer portfolio showcasing professional experience, certifications, and projects with dynamic data-driven architecture and optimized performance. Integrated Google Analytics (GA4) for real-time traffic insights and user engagement tracking on production deployments}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\href{https://github.com/neelkamal123-code/flutter_expense_manager}{\textbf{Expense Manager App}} $|$ \emph{Flutter, Dart, Provider, Shared Preferences, Material UI}}{}
+        \resumeItemListStart
+          \resumeItem{Flutter-based mobile application for tracking daily expenses with clean UI and efficient state management, implementing local data persistence with real-time updates}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\href{https://github.com/neelkamal123-code/React_Movie_Project}{\textbf{React Movie App}} $|$ \emph{React, JavaScript, CSS, API Integration}}{}
+        \resumeItemListStart
+          \resumeItem{React-based movie discovery application with searchable catalog, dynamic movie listings, and responsive UI powered by real-time API data}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\href{https://github.com/neelkamal123-code/python-pingpong}{\textbf{Ping Pong Game}} $|$ \emph{Python, Turtle Graphics}}{}
+        \resumeItemListStart
+          \resumeItem{2-player desktop Ping Pong game with smooth paddle controls, real-time score tracking, pause/resume, restart shortcuts, and first-to-7 win system. Features dynamic ball speed scaling after paddle collisions for increasing difficulty}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\href{https://github.com/neelkamal123-code/python-django-ecommerce}{\textbf{Django E-commerce}} $|$ \emph{Python, Django, SQLite, Bootstrap}}{}
+        \resumeItemListStart
+          \resumeItem{Full-stack e-commerce application with product catalog, cart management, customer authentication, checkout-to-order flow, and admin CRUD support}
+        \resumeItemListEnd
+
+    \resumeProjectHeading
+        {\href{https://github.com/neelkamal123-code/python-chatbot}{\textbf{Python AI Chatbot}} $|$ \emph{Python, LangChain, Ollama}}{}
+        \resumeItemListStart
+          \resumeItem{Terminal-based AI chatbot with session chat memory, clear/exit commands, and local LLM integration for smooth conversational interactions}
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-------------------------------------------
+\end{document}
